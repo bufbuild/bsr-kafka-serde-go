@@ -10,7 +10,7 @@ require (
 	github.com/confluentinc/confluent-kafka-go/v2 v2.16.1
 	github.com/google/go-cmp v0.7.0
 	github.com/segmentio/kafka-go v0.4.51
-	github.com/sethvargo/go-retry v0.5.0
+	github.com/sethvargo/go-retry v0.7.0
 	github.com/stretchr/testify v1.12.1
 	github.com/twmb/franz-go v1.22.3
 	github.com/twmb/franz-go/pkg/kadm v1.20.0

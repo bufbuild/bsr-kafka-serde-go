@@ -143,14 +143,11 @@ func (s *Serde) Deserialize(ctx context.Context, value []byte, commit, messageFQ
 	}
 	if messageDescriptor == nil { //nolint: nestif // No need to restructure this.
 		response, err, _ := s.sfGroup.Do(key.String(), func() (any, error) {
+			retryCtx, cancel := context.WithTimeout(ctx, 30*time.Second)
+			defer cancel()
 			return retry.DoValue(
-				ctx,
-				retry.WithJitter(100*time.Millisecond,
-					retry.WithMaxDuration(
-						30*time.Second,
-						retry.NewExponential(time.Second),
-					),
-				),
+				retryCtx,
+				retry.WithJitter(100*time.Millisecond, retry.NewExponential(time.Second)),
 				func(ctx context.Context) (*modulev1.GetFileDescriptorSetResponse, error) {
 					response, err := s.fileDescriptorSetClient.GetFileDescriptorSet(ctx, &modulev1.GetFileDescriptorSetRequest{
 						ResourceRef: &modulev1.ResourceRef{
@@ -325,14 +322,11 @@ func (s *Serde) resolveCommit(ctx context.Context, dep genSDKDep) (string, error
 		if ok {
 			return commit, nil
 		}
+		retryCtx, cancel := context.WithTimeout(ctx, 30*time.Second)
+		defer cancel()
 		response, err := retry.DoValue(
-			ctx,
-			retry.WithJitter(100*time.Millisecond,
-				retry.WithMaxDuration(
-					30*time.Second,
-					retry.NewExponential(time.Second),
-				),
-			),
+			retryCtx,
+			retry.WithJitter(100*time.Millisecond, retry.NewExponential(time.Second)),
 			func(ctx context.Context) (*modulev1.ListCommitsResponse, error) {
 				response, err := s.commitClient.ListCommits(ctx, &modulev1.ListCommitsRequest{
 					IdQuery: dep.shortCommit,
