@@ -24,8 +24,8 @@ github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWD
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 github.com/twmb/franz-go v1.22.4 h1:S2jKmbOv9JLHJ3OUhECdj7p1KJp1Q31q3IT4rmnY4ow=
 github.com/twmb/franz-go v1.22.4/go.mod h1:GDP79AyB2DrlpZ7+/B4ah1F4mSNCLeT2pbRxRj1ygbk=
-github.com/twmb/franz-go/pkg/kadm v1.20.0 h1:Gx9q6UwA1QP0SXHutlT3iNpGC3dfm5DY5XDdUYrC9M8=
-github.com/twmb/franz-go/pkg/kadm v1.20.0/go.mod h1:84WtODAAftpVi1KQIr+rrIaYMjk3TXBmZKv1w1pnD8Y=
+github.com/twmb/franz-go/pkg/kadm v1.20.1 h1:tYEHkPXG/2v//26wpQKVG/5rAqppO6ZxRQtcukw4p8o=
+github.com/twmb/franz-go/pkg/kadm v1.20.1/go.mod h1:Uo324Acdk0d9V2O52/sCkjEBU5zwn9FFXyGlPnMopAw=
 github.com/twmb/franz-go/pkg/kmsg v1.15.2 h1:uqpiNaTc2xbXNPXu1xFrOuUkQKwkwRmy43lOQINpqk0=
 github.com/twmb/franz-go/pkg/kmsg v1.15.2/go.mod h1:sGkGxKexpRLBThFHJLjjywcyfkK09qB/g+X+wFWZQ/A=
 github.com/xdg-go/pbkdf2 v1.0.0 h1:Su7DPu48wXMwC3bs7MCNG+z4FhcyEuz5dlvchbq0B0c=
