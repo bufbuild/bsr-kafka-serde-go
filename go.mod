@@ -13,7 +13,7 @@ require (
 	github.com/sethvargo/go-retry v0.7.0
 	github.com/stretchr/testify v1.12.1
 	github.com/twmb/franz-go v1.22.4
-	github.com/twmb/franz-go/pkg/kadm v1.20.0
+	github.com/twmb/franz-go/pkg/kadm v1.20.1
 	golang.org/x/sync v0.25.0
 	google.golang.org/protobuf v1.36.12
 )
