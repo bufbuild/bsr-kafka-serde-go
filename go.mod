@@ -5,7 +5,7 @@ go 1.26.10
 require (
 	buf.build/gen/go/bufbuild/registry/connectrpc/gosimple v1.21.1-20261130185104-c1d976dac25f.1
 	buf.build/gen/go/bufbuild/registry/protocolbuffers/go v1.36.12-20261130185104-c1d976dac25f.2
-	buf.build/gen/go/opentelemetry/opentelemetry/protocolbuffers/go v1.36.12-20261002203906-f3a7b1f1162b.2
+	buf.build/gen/go/opentelemetry/opentelemetry/protocolbuffers/go v1.36.12-20261204210820-a6bc4f0ffb5b.2
 	connectrpc.com/connect v1.21.1
 	github.com/confluentinc/confluent-kafka-go/v2 v2.16.1
 	github.com/google/go-cmp v0.7.0
